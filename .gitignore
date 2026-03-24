@@ -1,0 +1,39 @@
+# 환경변수 (절대 커밋 금지)
+.env
+*.env
+
+# Python 캐시
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# 로그 / 스크린샷
+logs/
+*.png
+*.jpg
+*.jpeg
+*.mp4
+
+# 런타임 상태
+state/drive_state.json
+
+# 다운로드 임시 폴더
+*.zip
+*.tar.gz
+
+# Claude Code 설정
+.claude/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
